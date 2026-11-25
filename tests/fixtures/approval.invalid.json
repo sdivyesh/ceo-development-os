@@ -1,0 +1,10 @@
+{
+  "proposal_id": "PROP-SYNTHETIC-001",
+  "operation": "append",
+  "target_id": "SYNTHETIC",
+  "record_id": "EVD-SYNTHETIC-001",
+  "exact_text": "Synthetic example",
+  "baseline": "Synthetic revision",
+  "approval_status": "approved",
+  "execution_status": "not_started"
+}

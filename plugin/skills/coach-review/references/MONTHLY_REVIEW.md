@@ -1,0 +1,2 @@
+# Monthly review
+Review actual domains/modes, useful insights, transfer evidence, behavior reports, unresolved hypotheses, quality concerns, corrections and permission failures. Ask what was genuinely new and what was not useful. Compare two or more distinct cases where available; otherwise note insufficient baseline. Decide jointly whether to continue, change method or seek credentialed human support. Draft any profile or roadmap changes for explicit approval; never auto-promote hypotheses.

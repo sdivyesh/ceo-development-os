@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "proposal_id",
+    "operation",
+    "target_id",
+    "record_id",
+    "exact_text",
+    "baseline",
+    "approval_status",
+    "execution_status"
+  ],
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "pattern": "^PROP-[A-Z0-9-]+$"
+    },
+    "operation": {
+      "enum": [
+        "append",
+        "correct",
+        "suppress"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^EVD-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+    },
+    "exact_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approval_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "execution_status": {
+      "enum": [
+        "not_started",
+        "verified",
+        "uncertain"
+      ]
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "approval_status": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "approved_at"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "verified_at",
+          "approved_at"
+        ],
+        "properties": {
+          "approval_status": {
+            "const": "approved"
+          }
+        }
+      }
+    }
+  ]
+}

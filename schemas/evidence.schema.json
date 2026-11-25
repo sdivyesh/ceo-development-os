@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "session_id",
+    "date",
+    "domain",
+    "mode",
+    "observation",
+    "classification",
+    "source",
+    "confidence",
+    "counterevidence",
+    "approval_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^EVD-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+    },
+    "session_id": {
+      "type": "string",
+      "pattern": "^SES-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "domain": {
+      "enum": [
+        "strategy",
+        "commercial",
+        "leadership",
+        "judgment",
+        "executive_effectiveness",
+        "intellectual_breadth"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "coaching",
+        "mentoring",
+        "teaching",
+        "sparring",
+        "simulation",
+        "reflection"
+      ]
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "classification": {
+      "enum": [
+        "user_stated",
+        "observed_in_session",
+        "hypothesis",
+        "disputed",
+        "behaviorally_validated"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "not_assessed"
+      ]
+    },
+    "counterevidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approval_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "superseded",
+        "suppressed"
+      ]
+    },
+    "approved_on": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "supersedes": {
+      "type": "string",
+      "pattern": "^EVD-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+    },
+    "prompt_level": {
+      "enum": [
+        "independent",
+        "prompted",
+        "not_observed"
+      ]
+    },
+    "interpretation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "remaining_uncertainty": {
+      "type": "string"
+    },
+    "concept": {
+      "type": "string"
+    },
+    "transfer_test": {
+      "type": "string"
+    },
+    "behavioral_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sensitivity": {
+      "enum": [
+        "ordinary",
+        "personal",
+        "sensitive"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "approval_status": {
+            "enum": [
+              "approved",
+              "superseded",
+              "suppressed"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "approved_on"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "classification": {
+            "const": "hypothesis"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "interpretation",
+          "remaining_uncertainty"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "classification": {
+            "const": "behaviorally_validated"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "behavioral_evidence"
+        ]
+      }
+    }
+  ]
+}

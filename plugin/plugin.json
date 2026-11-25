@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ceo-development-os",
+  "version": "2.0.0-rc.5",
+  "description": "Private ICF-informed executive development workflows with controlled memory and coaching quality review.",
+  "author": {
+    "name": "Plugin owner"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CEO Development Operating System",
+        "shortDescription": "Executive development coach",
+        "longDescription": "Voice-first executive, intellectual, personal and technology development; adaptive learning and approved records. Not a credentialed coach.",
+        "developerName": "Plugin owner",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Coach me.",
+          "Give me a CEO dilemma.",
+          "Review my progress."
+        ]
+      }
+    }
+  }
+}

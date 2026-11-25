@@ -1,0 +1,4 @@
+# Memory governance
+See plugin/skills/development-memory/references/MEMORY_POLICY.md and APPROVAL_PROTOCOL.md for executable methodology. Drive is intended canonical state after approval; Git is never personal state. Folder convention: projects/ceo-development-os/{governance,development,knowledge,evaluations,archive}. Private README and document register map exact IDs, schema version, approved status, deployed commit and version. Personal charter and journal originals remain untouched. Approval of storage is not truth; distinguish user-stated, observed, hypothesis, disputed, behaviorally validated. No migration during RC1 staging. Correction, provenance, least-necessary retrieval, conflict check, duplicate check and post-write verification required.
+
+See PRIVACY_THREAT_MODEL.md. Explicit memory consent, bootstrap URL, active evidence authority, suppression and exact approval envelope required; no real migration before synthetic qualification.

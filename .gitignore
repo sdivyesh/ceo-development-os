@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+.venv/
+.env
+.env.*
+*.zip
+local/
+private/
+migration/
+**/DOCUMENT_REGISTER.local.yaml
+**/personal-records/

@@ -1,0 +1,13 @@
+{
+  "record_id": "EVD-SYNTHETIC-001",
+  "session_id": "SES-SYNTHETIC-001",
+  "date": "2026-11-24",
+  "domain": "judgment",
+  "mode": "simulation",
+  "observation": "Synthetic case response",
+  "classification": "observed_in_session",
+  "source": "Synthetic fixture",
+  "confidence": "low",
+  "counterevidence": "unknown",
+  "approval_status": "pending"
+}

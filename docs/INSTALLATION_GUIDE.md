@@ -1,0 +1,9 @@
+# Installation and qualification (RC5)
+## Prerequisites
+Git, Python 3 and dependencies from requirements-dev.txt; access to a supported private Plugin creation workflow in the intended ChatGPT account. Host availability and voice activation vary; do not assume install rights or connector support.
+## Build
+From a clean checkout at repository root: install dependencies with python -m pip install -r requirements-dev.txt; run python scripts/validate.py and python -m unittest discover -s tests -v; record full reviewed SHA with git rev-parse HEAD; run python scripts/package.py --ref <full-reviewed-sha>. Record archive SHA256 and review the 24-file allowlist. Do not add private data to source.
+## Install your own instance
+Use the supported private Plugin Creator workflow, if available, with the built ZIP. Create a new private instance only for first-time installation; an existing owner updates their own verified Plugin with separate approval. Never reuse another user's Plugin ID, account or storage mapping. Verify five skills, four pillars, six canonical domains and both explicit and natural invocation. Start with Coach me; follow ONBOARDING.md. No assumption of automatic routing.
+## Memory and future gates
+Memory is optional and unconfigured by default. Separately approve isolated synthetic storage; verify owner/scope, exact private register, scoped read-only retrieval, approved synthetic append, duplicate/conflict/timeout/suppression/injection, two-identity isolation and voice safety. Connector scope is not folder ACL. Real migration requires separate approval, source preservation, permissions and verification, then canonical designation. No screen interaction while driving. No automated cutover. Retain Project fallback, stop Plugin use if desired, uninstall only on request; corrective entries or user-managed restore. Runtime qualification remains pending; no guarantees from source tests.

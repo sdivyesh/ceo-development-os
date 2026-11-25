@@ -1,0 +1,17 @@
+schema_version: '1.0'
+project_slug: ceo-development-os
+status: unconfigured
+plugin_version: null
+git_commit: null
+artifact_sha256: null
+records:
+  charter: null
+  roadmap: null
+  memory_policy: null
+  profile: null
+  journal: null
+  backlog: null
+  evidence: null
+  knowledge_index: null
+  coach_quality: null
+# Blank example only. Store populated register privately in Drive.

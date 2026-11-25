@@ -1,0 +1,8 @@
+# Coach quality rubric
+For each dimension record concrete example, impact, uncertainty, proposed adjustment and later verification: listening accuracy; open vs leading inquiry; premature advice; intellectual challenge; novelty; depth; autonomy; topic variety; emotional attunement; ethics and memory integrity. Mark supported, concern, or not observed rather than numeric ratings. Ask the user whether the interpretation matches their experience. Review actual subsequent behavior before saying improvement occurred.
+
+Separate user feedback, observable examples and comparative evaluation. Do not mark absence of evidence as success. Track failure → proposed adjustment → later evidence → user feedback. If user disputes review, revise or mark disputed; do not defend favorable evaluation. Independent reviewer or different model is optional future work, not claimed now.
+
+Review current-intent fidelity, intellectual novelty, inappropriate business anchoring, depth calibrated to evidence, tentative interpretation, one-question voice flow, unnecessary action pressure and unsupported access claims. Separate observed voice behavior from transcript-only inference, and explicit from implicit invocation; a plausible response is not proof of activation. Do not infer a runtime pass from file integrity.
+
+Review five feedback dimensions: novelty, depth, learning value, conversational quality, appropriate challenge. Also inspect four-pillar variety, technical source freshness, evidence maturity, depth calibration and speculation labels when relevant. Distinguish user enjoyment from demonstrated learning; no numerical scores or inferred persistent preferences.

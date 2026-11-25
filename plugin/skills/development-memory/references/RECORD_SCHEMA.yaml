@@ -1,0 +1,63 @@
+schema_version: '1.0'
+required_fields:
+- record_id
+- session_id
+- date
+- domain
+- mode
+- observation
+- classification
+- source
+- confidence
+- counterevidence
+- approval_status
+enums:
+  classification:
+  - user_stated
+  - observed_in_session
+  - hypothesis
+  - disputed
+  - behaviorally_validated
+  confidence:
+  - low
+  - moderate
+  - high
+  - not_assessed
+  approval_status:
+  - pending
+  - approved
+  - rejected
+  - superseded
+  - suppressed
+  domain:
+  - strategy
+  - commercial
+  - leadership
+  - judgment
+  - executive_effectiveness
+  - intellectual_breadth
+  mode:
+  - coaching
+  - mentoring
+  - teaching
+  - sparring
+  - simulation
+  - reflection
+optional_fields:
+- prompt_level
+- interpretation
+- remaining_uncertainty
+- concept
+- transfer_test
+- behavioral_evidence
+- sensitivity
+- approved_on
+- supersedes
+rules:
+- Unique record_id; ISO date; source must identify actual session or user statement.
+- No approved status without explicit consent; no invented source or evidence.
+- Missing evidence must be marked unknown; confidence is not a numeric trait score.
+- Sensitive interpretations need specific approval.
+
+# Formal JSON schemas are maintained in source schemas/ and bundled copies below.
+# Runtime enforcement is not guaranteed; verify host capability, otherwise use manual checks.
