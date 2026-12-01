@@ -14,7 +14,7 @@ python -O -m unittest discover -s tests -v
 git rev-parse HEAD
 ```
 
-Record the full reviewed SHA and actual environment. Then run `python scripts/package.py --ref FULL_REVIEWED_SHA` (replace placeholder with the exact 40-character SHA). Review the 24-file allowlist, verify ZIP contents and SHA256, and build twice to check determinism. The unchanged RC5 ZIP contains only the plugin payload; distribute the repository LICENSE alongside it as part of the release. Do not add private data to source.
+Record the full reviewed SHA and actual environment. Then run `python scripts/package.py --ref FULL_REVIEWED_SHA` (replace placeholder with the exact 40-character SHA). Review the 24-file allowlist, verify ZIP contents and SHA256, and build twice to check determinism. The unchanged RC5 ZIP contains only the plugin payload; distribute the repository LICENSE alongside it as part of the release. Do not add private data to source. The 2026-12-01 qualification build is recorded in [public release qualification](PUBLIC_RELEASE_QUALIFICATION.md). Rebuild the exact commit you intend to publish.
 
 ## Install your own instance
 

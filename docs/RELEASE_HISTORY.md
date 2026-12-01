@@ -15,3 +15,6 @@ Nov 25: roadmap, current state, architecture, decision log, release history, REA
 
 ## Standalone repository migration
 2026-11-25: clean snapshot of RC5 source; no change to payload, no reinstall. Historical source hashes identify prior release commits, not necessarily objects in this repository. Original history remains outside this repository. Private deployment IDs and instance metadata are not distributed. Migration qualification is tracked separately. Runtime acceptance remains pending.
+
+## Public preview qualification
+2026-12-01: documentation and proposed MIT license on `release/public-preview-rc5`. No payload or version change and no published release. Fresh static and synthetic evidence, two deterministic builds, and the security review are in PUBLIC_RELEASE_QUALIFICATION.md. The reproduced archive SHA-256 is `93185f62f5d5421aa359969fe53d9c113bc65f237abb7d4766ce92128a88305e`. Independent installation and publication remain open.
