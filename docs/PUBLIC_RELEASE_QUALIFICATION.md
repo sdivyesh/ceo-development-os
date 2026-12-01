@@ -44,7 +44,9 @@ The ZIP contains the allowlisted plugin files only. It does not contain `LICENSE
 
 Local ZIP files are gitignored and were not committed or uploaded. No GitHub release was created.
 
-This documentation commit does not change allowlisted plugin blobs. Rebuild the exact commit that will be published and require the same SHA-256 before publication. The pull request records that confirming rebuild.
+Commit `ced5416f1ace24575cab10d739d2789ae253d46f` contains the qualification record and no plugin changes. It was packaged twice on 2026-12-01. Both archives were byte-identical to each other and to the build of `5abb8b2eda5013cd599c8b7354321595d75891dd`. SHA-256 remained `93185f62f5d5421aa359969fe53d9c113bc65f237abb7d4766ce92128a88305e`.
+
+This paragraph is a later documentation commit. Rebuild whatever commit will actually be published, including this one, and require the same SHA-256. The pull request records that later rebuild.
 
 ## Security and privacy audit
 
