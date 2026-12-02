@@ -4,7 +4,7 @@ CEO-DOS is an experimental, independently installed AI developmental framework. 
 
 ## Option A — install a reviewed plugin (where supported)
 
-1. Check the repository [Releases page](https://github.com/sdivyesh/ceo-development-os/releases) for the approved RC5 ZIP and SHA-256 checksum. If no release exists, use Option B or ask a developer to build from the reviewed commit using the installation guide.
+1. On the repository [Releases page](https://github.com/sdivyesh/ceo-development-os/releases), download `ceo-development-os-2.0.0-rc.5.zip`, `LICENSE`, and `SHA256SUMS.txt` from the `v2.0.0-rc.5` prerelease. Keep the license with the archive. If those assets are not visible, the repository may still be private, or use Option B. Developers can also build from the reviewed commit in the installation guide.
 2. Verify the downloaded ZIP against the published SHA-256 checksum (for example, on macOS run `shasum -a 256 filename.zip`; on Windows PowerShell run `Get-FileHash filename.zip -Algorithm SHA256`).
 3. If your ChatGPT account offers a supported private Plugin creation/import workflow accepting this package, create your own private instance. Do not reuse another person's plugin identity or storage. If the workflow is unavailable, use Option B.
 4. Explicitly select your installed plugin and start in text with "Coach me for 15 minutes. Surprise me." Verify that it recognizes the four pillars and six canonical competency domains in the repository.

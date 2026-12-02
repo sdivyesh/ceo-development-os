@@ -1,5 +1,7 @@
 # Independent installation smoke test
 
+For the v2.0.0-rc.5 experimental preview, the founder deferred this qualification on 2026-12-02. Deferral is not a passed test and does not remove the gate for a later release. Use the protocol below when the gate is in force.
+
 Use a separate eligible account that has never held this plugin. Do not open, update, or reuse an existing installation. Do not connect storage, enable persistent memory, or grant connectors. Do not enter real names, employer details, or confidential facts. Use a fictional scenario.
 
 This is an installation and first-session check. It does not qualify runtime cases H01–H14, automatic voice routing, or research quality.

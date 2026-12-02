@@ -92,9 +92,29 @@ Payload wording left unchanged so the RC5 hash stays stable:
 
 Historical notes that said "no public release" described the pre-qualification boundary. They are not publication approval. Current product docs now distinguish a prepared experimental preview from merge, visibility, and publication, which remain unapproved. `docs/STANDALONE_QUALIFICATION.md` stays a historical migration record.
 
+## 2026-12-02 source rerun
+
+Before the governance commit, on the same host and pinned dependencies, `python scripts/validate.py` passed and both test commands passed 22/22. Normal runtime 2.994s. Optimized runtime 3.094s. The diff from `c87a68aa39e004a193adb2a386cd7f06bc987c21` contained no plugin, schema, or allowlist changes and no email addresses, tokens, or Drive URLs. The confirming rebuild belongs to the exact commit that is tagged.
+
+## 2026-12-02 approvals
+
+The maintainer confirmed personal ownership and redistribution rights, the copyright line `Copyright (c) 2026 Divyesh Shah`, public exposure of the existing git author metadata, and distribution of LICENSE beside the ZIP. MIT and sole-maintainer governance were already approved. Independent installation is deferred for this preview only and is not marked passed. A visibility change was not approved.
+
+Both ICF citation URLs returned HTTP 403 to HEAD and GET requests from this client on 2026-12-02. Link liveness is unresolved. The plugin files containing those URLs were not modified.
+
+Access review of the GitHub repository, without granting or revoking access:
+
+- Collaborators: `sdivyesh` only, role admin. No teams, invitations, or deploy keys.
+- Webhooks: none. Actions enabled with all actions allowed, no workflows, no environments, and no Actions secrets. Pages is not configured.
+- Auto-merge is disabled. Merge, squash, and rebase merges are allowed. Branch deletion on merge is off.
+- Branch protection and rulesets returned HTTP 403 because this private repository's plan does not expose them. They were not changed. Installed GitHub Apps could not be listed with the available token. Private vulnerability reporting returned HTTP 404.
+
+The release tag, exact tagged SHA, and asset verification are recorded only after publication. A documentation commit that records them is not the tagged source.
+
 ## Not verified
 
-- Independent eligible-account installation and the smoke protocol in `INDEPENDENT_SMOKE_TEST.md`.
+- Independent eligible-account installation. Deferred for v2.0.0-rc.5; protocol retained in `INDEPENDENT_SMOKE_TEST.md`.
 - Runtime cases H01–H14, automatic voice invocation, live research quality, and longitudinal effectiveness.
-- Merge, GitHub prerelease creation, visibility change, and unauthenticated download after publication.
+- Unauthenticated download after a visibility change. Visibility remains private.
 - Contents of the historical source repository that supplied the original RC1–RC5 commits.
+- Branch protection, rulesets, and installed GitHub Apps, for the access reasons above.

@@ -1,6 +1,6 @@
 # RC5 public experimental preview — release candidate notes
 
-Version: 2.0.0-rc.5. Preparation date: 2026-12-01. This is a proposed distribution of the existing RC5 payload, not a new functional release.
+Version: 2.0.0-rc.5. Approved as a private experimental prerelease on 2026-12-02. This is the existing RC5 payload, not a new functional release. Repository visibility is unchanged by these notes.
 
 ## Scope
 
@@ -10,37 +10,39 @@ Five skills (coach, planner, simulator, review, governed memory methodology); fo
 
 November 25 migration evidence remains in [standalone qualification](STANDALONE_QUALIFICATION.md). Fresh qualification on 2026-12-01 used commit `5abb8b2eda5013cd599c8b7354321595d75891dd`, Python 3.13.7, PyYAML 6.0.2, and jsonschema 4.23.0. Static validation passed. Tests were 22/22 normal and 22/22 optimized. Two builds were byte-identical: 35,480 bytes, 24 files, SHA-256 `93185f62f5d5421aa359969fe53d9c113bc65f237abb7d4766ce92128a88305e`, the same fingerprint as the historical RC5 archive. Full record: [public release qualification](PUBLIC_RELEASE_QUALIFICATION.md).
 
-These checks are static and synthetic. Independent installation, automatic voice activation, live research quality, and longitudinal effectiveness are not established.
+These checks are static and synthetic. The founder deferred independent installation for this preview on 2026-12-02. That deferral is not a pass. Automatic voice activation, live research quality, and longitudinal effectiveness are not established.
 
-## Pre-distribution gates
+## Decisions for this preview
 
-- Owner confirms rights in all software and documentation and approves MIT licensing, the copyright line, and external distribution.
-- 2026-12-01 audit of this repository's history, refs, source, metadata, and package is recorded. It is not a guarantee, and it does not include the earlier source repository. Owner reviews the git author-metadata finding before any visibility change.
-- Static validation and pinned-dependency regression tests for the commit above are recorded. Repeat them if the plugin payload changes.
-- Two builds from that commit matched and contained no detected personal data. `LICENSE` is not inside the ZIP. Distribute it beside the archive, or approve a packaging change that would produce a new hash. Rebuild the exact commit that will be published.
-- Install in an independent eligible account using [the smoke protocol](INDEPENDENT_SMOKE_TEST.md). Record text and voice separately. No memory connections.
-- Approve merge and release. Publish the ZIP, `LICENSE`, SHA-256, and the prerelease notes below. Verify unauthenticated download and docs after the owner changes visibility.
+- MIT is approved. Copyright line: `Copyright (c) 2026 Divyesh Shah`, after the owner confirmed personal ownership and redistribution rights.
+- The canonical repository is sole-maintainer controlled. MIT still governs independent copies.
+- Existing git history and author metadata are retained. History was not rewritten.
+- ICF references stay nominative, with the non-certification disclaimer. No ICF text was copied. Both citation URLs returned HTTP 403 to the release client, so their availability is unresolved. The plugin text was not edited.
+- LICENSE ships beside the ZIP. The archive itself is unchanged.
+- Publish the private prerelease only from a commit whose rebuilt ZIP matches the fingerprint below.
 
 ## Prerelease notes
 
-Copy this body when creating the GitHub prerelease. Do not publish it until the remaining checklist items are approved.
+Use this body for the GitHub prerelease. The tag points at the qualified source commit. A later commit may record the tag and asset check; that later commit is not the release source.
 
 ```
-CEO-DOS 2.0.0-rc.5 is an experimental preview of the existing five-skill coaching package.
+CEO Development OS 2.0.0-rc.5 is an experimental preview of the existing five-skill coaching package. It is a building-in-public release of the current payload, not a finished product and not a new functional release.
 
 SHA-256: 93185f62f5d5421aa359969fe53d9c113bc65f237abb7d4766ce92128a88305e
 Archive: ceo-development-os-2.0.0-rc.5.zip (35,480 bytes, 24 files)
-License: MIT. The LICENSE file is attached beside the ZIP and must travel with any copy. The ZIP does not contain it.
+License: MIT, Copyright (c) 2026 Divyesh Shah. LICENSE is attached beside the ZIP and must accompany any copy or substantial portion. The ZIP does not contain it.
 
-The archive matches the previously qualified RC5 payload. It adds no new coaching capability. Persistent memory, background research, and autonomous operation are not configured.
+Five skills, four developmental pillars, six canonical competency domains, and six modes. Persistent developmental memory, adaptive learner state, proactive research, and autonomous or background operation are not configured. Public research and voice routing depend on the host. Private plugin import also depends on the host; QUICKSTART.md describes a manual Project fallback.
 
-Verified before this draft: static validation, 22/22 normal tests, 22/22 optimized tests, and two byte-identical builds on Python 3.13.7 with PyYAML 6.0.2 and jsonschema 4.23.0. Not verified: independent-account installation, automatic voice activation, live research quality, or developmental outcomes.
+Static and synthetic qualification: validation passed, 22/22 tests normal, and 22/22 tests optimized, on Python 3.13.7 with PyYAML 6.0.2 and jsonschema 4.23.0. Two builds matched the historical RC5 archive. These checks do not show that a live coaching session succeeded.
 
-Install only in your own private plugin. Do not reuse another person's instance or connect personal records. If import is unavailable, use the manual Project fallback in QUICKSTART.md.
+Independent-account installation was deferred for this preview. It was not passed, and the protocol remains for a later release. Automatic voice invocation, live research quality, and longitudinal effectiveness are unqualified.
 
-This is not credentialed coaching, therapy, or professional advice.
+Install only as your own private plugin. Do not reuse another person's instance, connect personal records, or enable memory for this preview. There is no claim of credentialed coaching, measured developmental outcomes, or guaranteed privacy.
+
+The canonical repository is sole-maintainer controlled. MIT applies to your independent copy.
 ```
 
 ## Limitations
 
-No claim of professional coaching credentials, validated learner assessment, durable memory, guaranteed privacy, autonomous execution or measured developmental improvement. The system can be mistaken, sycophantic or fail to follow the framework. User remains responsible for conclusions. See SECURITY.md. Public release is not yet approved by this document.
+No claim of professional coaching credentials, validated learner assessment, durable memory, guaranteed privacy, autonomous execution or measured developmental improvement. The system can be mistaken, sycophantic or fail to follow the framework. User remains responsible for conclusions. See SECURITY.md. This document approves the private experimental prerelease described above. It does not approve a visibility change, memory, or a claim that independent installation passed.
