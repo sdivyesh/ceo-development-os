@@ -109,7 +109,11 @@ Access review of the GitHub repository, without granting or revoking access:
 - Auto-merge is disabled. Merge, squash, and rebase merges are allowed. Branch deletion on merge is off.
 - Branch protection and rulesets returned HTTP 403 because this private repository's plan does not expose them. They were not changed. Installed GitHub Apps could not be listed with the available token. Private vulnerability reporting returned HTTP 404.
 
-The release tag, exact tagged SHA, and asset verification are recorded only after publication. A documentation commit that records them is not the tagged source.
+## Tagged source and asset check
+
+Tag `v2.0.0-rc.5` points at `7b451a23d1ebb2059ffac56e321d13b50bda6fe5`. That commit was qualified on macOS 26.6.2, Darwin arm64, Python 3.13.7, PyYAML 6.0.2, and jsonschema 4.23.0. Static validation passed. Normal tests were 22/22 in 3.092s. Optimized tests were 22/22 in 3.169s. Two builds were byte-identical: 35,480 bytes, 24 files, SHA-256 `93185f62f5d5421aa359969fe53d9c113bc65f237abb7d4766ce92128a88305e`.
+
+The prerelease is https://github.com/sdivyesh/ceo-development-os/releases/tag/v2.0.0-rc.5. It is a prerelease, not a draft. Assets are `ceo-development-os-2.0.0-rc.5.zip`, `LICENSE`, and `SHA256SUMS.txt`. An authenticated download matched `SHA256SUMS.txt` and the LICENSE copyright line. The repository remained private. Unauthenticated requests returned 404. This paragraph is a later documentation commit. The tag was not moved.
 
 ## Not verified
 

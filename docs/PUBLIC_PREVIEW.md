@@ -43,6 +43,10 @@ Install only as your own private plugin. Do not reuse another person's instance,
 The canonical repository is sole-maintainer controlled. MIT applies to your independent copy.
 ```
 
+## Publication record
+
+Tag `v2.0.0-rc.5` points at `7b451a23d1ebb2059ffac56e321d13b50bda6fe5`. The prerelease is https://github.com/sdivyesh/ceo-development-os/releases/tag/v2.0.0-rc.5. This record is a later commit. The tag was not moved.
+
 ## Limitations
 
 No claim of professional coaching credentials, validated learner assessment, durable memory, guaranteed privacy, autonomous execution or measured developmental improvement. The system can be mistaken, sycophantic or fail to follow the framework. User remains responsible for conclusions. See SECURITY.md. This document approves the private experimental prerelease described above. It does not approve a visibility change, memory, or a claim that independent installation passed.
